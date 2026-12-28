@@ -97,6 +97,12 @@ figcaption strong { color: var(--text); font-weight: 600; }
 code { font-family: Consolas, ui-monospace, monospace; font-size: .95em; }
 pre { max-width: 42rem; margin: 0 0 1rem; padding: 1rem 1.25rem; overflow-x: auto; background: var(--panel); border-radius: 12px; line-height: 1.5; }
 
+.coffee { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 2rem; margin-top: 2rem; padding: 1.25rem 1.5rem; background: var(--panel); border: 1px solid var(--line); border-radius: 16px; }
+.coffee p { flex: 1 1 18rem; margin: 0; }
+.button { display: inline-flex; align-items: center; gap: .625rem; min-height: 3rem; padding: .625rem 1.25rem; background: #ffd24a; border: 1px solid #a87800; border-radius: 12px; color: #14171c; font-weight: 600; text-decoration: none; }
+.button:hover { background: #ffc21a; }
+.button svg { flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
 /* Footer */
 .site-footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .9375rem; }
 .site-footer .wrap { padding-top: 2rem; padding-bottom: 2.5rem; }
