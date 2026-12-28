@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="color-scheme" content="light dark">
+  <title>Privacy | Seko-Labs</title>
+  <meta name="description" content="What the Seko-Labs widgets, the SoundStrip companion and this website do with your data.">
+  <link rel="canonical" href="https://seko-labs.github.io/privacy/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Privacy | Seko-Labs">
+  <meta property="og:description" content="What the Seko-Labs widgets, the SoundStrip companion and this website do with your data.">
+  <meta property="og:url" content="https://seko-labs.github.io/privacy/">
+  <meta property="og:image" content="https://seko-labs.github.io/assets/img/soundstrip-companion.png">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/">Seko-Labs</a>
+      <nav aria-label="Main">
+        <ul class="menu">
+          <li>
+            <details class="submenu">
+              <summary>iCUE Widgets</summary>
+              <ul>
+                <li><a href="/timer/">Timer</a></li>
+                <li><a href="/soundstrip/">SoundStrip</a></li>
+              </ul>
+            </details>
+          </li>
+          <li><a href="/support/">Support</a></li>
+          <li><a href="/privacy/" aria-current="page">Privacy</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+<div class="intro">
+      <h1>Privacy</h1>
+      <p class="lead">The widgets and the companion send no data to Seko-Labs.</p>
+      <p>Last updated: December 28, 2026</p>
+    </div>
+    <section>
+      <h2>Timer</h2>
+      <p>Timer does not use the network. It saves the duration you set and the state of the countdown on your PC, and nothing else. Its only permission is to play sound.</p>
+    </section>
+    <section>
+      <h2>SoundStrip</h2>
+      <p>SoundStrip shows the title, artist, album, cover and playback state that iCUE provides. It does not store them or send them anywhere. Its only network permission is <code>localhost:48762</code>, an address on your own PC, used to reach the companion.</p>
+    </section>
+    <section>
+      <h2>SoundStrip companion</h2>
+      <p>The optional companion reads the list of audio outputs and which app is playing, and gives them to the widget on your PC. It does not read song titles or artists, makes no Internet connection and keeps no log. It writes to the Windows registry only for “Start with Windows”.</p>
+      <p>It refuses requests from websites. Another program on your PC, or another widget you allow on port 48762, could ask it for the same information.</p>
+    </section>
+    <section>
+      <h2>This website and downloads</h2>
+      <p>This site has no cookies, trackers or external scripts. The site and the downloads are hosted by GitHub, which may log technical data such as your IP address under its own policy: see the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+    </section>
+    <section>
+      <h2>When you contact support</h2>
+      <p>If you write by email, Seko-Labs receives your address and your message, and uses them to answer you. GitHub issues are public and follow GitHub’s policy.</p>
+    </section>
+    <section>
+      <h2>If you buy me a coffee</h2>
+      <p>The “Buy me a coffee” link opens an external site, and nothing is loaded from it until you follow the link. Payments are handled there, under the <a href="https://buymeacoffee.com/privacy-policy">Buy Me a Coffee privacy policy</a>. Seko-Labs can see the details that service shares with creators, such as your name, email address, message and amount, but not your payment details.</p>
+    </section>
+    <section>
+      <h2>Other services</h2>
+      <p>iCUE and the Elgato Marketplace have their own privacy policies, which this page does not cover.</p>
+      <p>Questions? Write to <a href="mailto:sekolabs@proton.me">sekolabs@proton.me</a>.</p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Seko-Labs is independent and is not affiliated with, endorsed by or sponsored by CORSAIR or Elgato. Product names belong to their respective owners.</p>
+      <p><a href="/support/">Support</a> <a href="/privacy/">Privacy</a> <a href="https://github.com/Seko-Labs/seko-labs.github.io">GitHub</a> <a href="https://buymeacoffee.com/sekolabs">Buy me a coffee</a></p>
+    </div>
+  </footer>
+</body>
+</html>

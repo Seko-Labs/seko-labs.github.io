@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="color-scheme" content="light dark">
+  <title>SoundStrip for XENEON EDGE | Seko-Labs</title>
+  <meta name="description" content="See and control the music playing on Windows from XENEON EDGE. Companion setup, troubleshooting and uninstall.">
+  <link rel="canonical" href="https://seko-labs.github.io/soundstrip/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="SoundStrip for XENEON EDGE | Seko-Labs">
+  <meta property="og:description" content="See and control the music playing on Windows from XENEON EDGE. Companion setup, troubleshooting and uninstall.">
+  <meta property="og:url" content="https://seko-labs.github.io/soundstrip/">
+  <meta property="og:image" content="https://seko-labs.github.io/assets/img/soundstrip-companion.png">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/">Seko-Labs</a>
+      <nav aria-label="Main">
+        <ul class="menu">
+          <li>
+            <details class="submenu">
+              <summary class="current">iCUE Widgets</summary>
+              <ul>
+                <li><a href="/timer/">Timer</a></li>
+                <li><a href="/soundstrip/" aria-current="page">SoundStrip</a></li>
+              </ul>
+            </details>
+          </li>
+          <li><a href="/support/">Support</a></li>
+          <li><a href="/privacy/">Privacy</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+<div class="intro">
+      <h1><img class="icon" src="/assets/img/icon-soundstrip.svg" width="48" height="48" alt="">SoundStrip</h1>
+      <p class="lead">See and control the music playing on Windows, right from your XENEON EDGE.</p>
+      <p class="soon">Coming soon to the Elgato Marketplace</p>
+    </div>
+    <figure><img src="/assets/img/soundstrip-companion.png" width="1680" height="688" alt="SoundStrip with the companion: cover, title, artist, album, playback buttons, audio output button and open app button."></figure>
+    <dl class="facts">
+      <div><dt>Version</dt><dd>1.0.3</dd></div>
+      <div><dt>Requires</dt><dd>Windows, iCUE 5.47 or later, XENEON EDGE</dd></div>
+      <div><dt>Languages</dt><dd>English, French</dd></div>
+      <div><dt>Permission</dt><dd>localhost:48762, for the optional companion</dd></div>
+    </dl>
+
+    <nav class="toc" aria-label="On this page">
+      <h2>On this page</h2>
+      <ul>
+        <li><a href="#features">With or without the companion</a></li>
+        <li><a href="#companion">Get the companion</a></li>
+        <li><a href="#install">Install</a></li>
+        <li><a href="#troubleshooting">Troubleshooting</a></li>
+        <li><a href="#uninstall">Uninstall</a></li>
+      </ul>
+    </nav>
+
+    <section id="features">
+      <h2>With or without the companion</h2>
+      <p>The widget works on its own. A small optional Windows program, the companion, adds two functions that iCUE does not offer to widgets. Without it, those buttons are hidden and everything else works.</p>
+      <div class="pair">
+        <figure><img src="/assets/img/soundstrip-basic.png" width="1680" height="688" alt="SoundStrip without the companion: cover, title, artist, album and playback buttons." loading="lazy">
+          <figcaption><strong>Widget alone:</strong> cover, title, artist and album, with previous, play or pause, and next.</figcaption></figure>
+        <figure><img src="/assets/img/soundstrip-outputs.png" width="1680" height="688" alt="Audio output list with Desk Speakers selected, Studio Headphones and Living Room Display." loading="lazy">
+          <figcaption><strong>With the companion:</strong> also switch the audio output and open the app that is playing.</figcaption></figure>
+      </div>
+      <p>In the larger sizes, the audio outputs are always visible and one tap switches between them.</p>
+      <figure><img src="/assets/img/soundstrip-large.png" width="1688" height="696" alt="SoundStrip in a larger size, with three audio outputs and an Open Music Player button below the playback buttons." loading="lazy"></figure>
+      <p>The companion changes the default audio output only. It never changes the volume or the output used for calls. When music plays in a browser, the open button brings up the browser, not necessarily the right tab.</p>
+    </section>
+
+    <section id="companion">
+      <h2>Get the companion</h2>
+      <!-- Companion release: see "Publishing the companion" in CLAUDE.md. -->
+      <div class="notice">
+        <p><strong>Download coming soon.</strong> The companion, <code>soundstrip-companion.exe</code>, will be published in the GitHub Releases of this site, with its SHA-256 checksum shown here.</p>
+      </div>
+      <h3>The Windows warning</h3>
+      <p>The companion is not digitally signed. Windows SmartScreen may therefore show “Windows protected your PC” when you first start it. This means that Windows cannot identify the publisher; it does not say whether the file is safe or harmful.</p>
+      <p>Before you continue, compare the checksum of your file with the one published on this page. In PowerShell, from the folder that contains the file:</p>
+      <pre tabindex="0"><code>Get-FileHash .\soundstrip-companion.exe -Algorithm SHA256</code></pre>
+      <p>A match shows that you have the file Seko-Labs published, unchanged. It is not a security review. If it matches and you trust this source, choose <strong>More info</strong>, then <strong>Run anyway</strong>. If it does not match, delete the file. If you prefer not to run it, SoundStrip still works without the companion.</p>
+      <h3>What it does on your PC</h3>
+      <ul>
+        <li>It listens only on <code>127.0.0.1:48762</code>, which other devices cannot reach, and makes no Internet connection.</li>
+        <li>It refuses requests from websites. Another program on your PC, or another widget you allow on this port, could still call it.</li>
+        <li>It needs no administrator rights and keeps no log.</li>
+        <li>It writes to the Windows registry only for “Start with Windows”.</li>
+      </ul>
+    </section>
+
+    <section id="install">
+      <h2>Install</h2>
+      <ol>
+        <li>Put <code>soundstrip-companion.exe</code> in a folder where it can stay, then open it. No window appears: look for its icon near the clock, possibly among the hidden icons.</li>
+        <li>In iCUE, go to <strong>Software Settings &gt; Widget Access &gt; SoundStrip</strong> and turn on <strong>localhost:48762</strong>. You do this only once.</li>
+        <li>Wait up to a minute. The audio output and open buttons appear in the widget.</li>
+        <li>To start the companion with your PC, click its icon and check <strong>Start with Windows</strong>. It is off by default.</li>
+      </ol>
+      <p>To update it, choose <strong>Quit</strong> in its menu, replace the file, then open it again.</p>
+    </section>
+
+    <section id="troubleshooting">
+      <h2>Troubleshooting</h2>
+      <h3>The audio output and open buttons are missing</h3>
+      <p>Check that the companion icon is near the clock, that <strong>localhost:48762</strong> is on in iCUE, and that <strong>Show Audio Output</strong> is on in the widget settings. Then wait a minute.</p>
+      <h3>Only the open button is missing</h3>
+      <p>The player has been closed, or Windows does not report an app that can be opened. Start the player again.</p>
+      <h3>The icon says “waiting for the widget”</h3>
+      <p>This is normal when the widget is not on screen. Otherwise, check the permission in iCUE.</p>
+      <h3>An audio output is missing</h3>
+      <p>Windows lists only outputs that are connected and turned on. A display that is off comes back a few seconds after you turn it on.</p>
+      <h3>“Port 48762 of this computer is not available”</h3>
+      <p>Another program is using the port, or the companion is running in another Windows session. This command shows the process number in its last column, which you can look up in the Details tab of Task Manager:</p>
+      <pre tabindex="0"><code>netstat -ano | findstr 48762</code></pre>
+      <h3>The app flashes in the taskbar instead of opening</h3>
+      <p>Windows sometimes stops a background program from bringing a window to the front. Click the flashing icon.</p>
+      <h3>“Start with Windows” is no longer checked</h3>
+      <p>This happens when the file has moved. Check it again from the new location.</p>
+      <p>Still stuck? <a href="/support/">Contact support</a>.</p>
+    </section>
+
+    <section id="uninstall">
+      <h2>Uninstall</h2>
+      <ol>
+        <li>Click the companion icon and uncheck <strong>Start with Windows</strong>.</li>
+        <li>Choose <strong>Quit</strong>.</li>
+        <li>Delete <code>soundstrip-companion.exe</code>.</li>
+      </ol>
+      <p>The companion leaves no settings or logs behind. To remove the widget as well, delete it in iCUE.</p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Seko-Labs is independent and is not affiliated with, endorsed by or sponsored by CORSAIR or Elgato. Product names belong to their respective owners.</p>
+      <p><a href="/support/">Support</a> <a href="/privacy/">Privacy</a> <a href="https://github.com/Seko-Labs/seko-labs.github.io">GitHub</a> <a href="https://buymeacoffee.com/sekolabs">Buy me a coffee</a></p>
+    </div>
+  </footer>
+</body>
+</html>
