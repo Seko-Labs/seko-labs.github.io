@@ -15,7 +15,7 @@ This repository is public: never add private information, local paths, or code a
 - Check any privacy or security claim against the source code before publishing it.
 
 ## Structure
-- `index.html`, `timer/`, `soundstrip/`, `support/`, `privacy/`, `404.html`: one file per page.
+- `index.html`, `timer/`, `soundstrip/`, `buddy/`, `support/`, `privacy/`, `404.html`: one file per page.
 - `assets/css/site.css`: all styles. `assets/img/`: screenshots and icons.
 - The header and footer are repeated in every page: change them everywhere.
 - Preview from the repository root with any static server, for example `python -m http.server 8000`.
